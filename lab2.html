@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+        }
+
+        /* This container puts the two boxes side-by-side */
+        .container {
+            display: flex;
+            gap: 20px; /* Space between the two boxes */
+            align-items: flex-start; /* Aligns them to the top */
+        }
+
+        fieldset {
+            border: 1px solid #777;
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        legend {
+            font-weight: bold;
+            padding: 0 5px;
+        }
+
+        /* This inner container puts text on left and image on right */
+        .general-info-layout {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 8px 5px; /* specific spacing replacing <br> */
+            vertical-align: top;
+        }
+
+        .label {
+            font-weight: bold;
+            white-space: nowrap; /* Keeps label on one line */
+        }
+        
+        /* Styles for the profile picture */
+        .profile-pic {
+            width: 150px;
+            height: auto;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Profile</h2>
+
+    <div class="container">
+        
+        <fieldset style="width: 45%;"> <legend>General Information</legend>
+            
+            <div class="general-info-layout">
+                <table>
+                    <tr>
+                        <td class="label">First Name</td>
+                        <td>:</td>
+                        <td>Mir Md</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Last Name</td>
+                        <td>:</td>
+                        <td>Kawsur</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Gender</td>
+                        <td>:</td>
+                        <td>Male</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Father's Name</td>
+                        <td>:</td>
+                        <td>XYZ</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Mother's Name</td>
+                        <td>:</td>
+                        <td>ZYX</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Blood Group</td>
+                        <td>:</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Religion</td>
+                        <td>:</td>
+                        <td>Islam</td>
+                    </tr>
+                </table>
+
+                <div>
+                    <img src="1.jpg" alt="Profile" class="profile-pic">
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset style="width: 55%;">
+            <legend>Contact Information</legend>
+            <table>
+                <tr>
+                    <td class="label">Email</td>
+                    <td>:</td>
+                    <td>kawsur@aiub.edu</td>
+                </tr>
+                <tr>
+                    <td class="label">Phone/Mobile</td>
+                    <td>:</td>
+                    <td>+880-01518XXXXXX</td>
+                </tr>
+                <tr>
+                    <td class="label">Website</td>
+                    <td>:</td>
+                    <td>https://kawsur.me</td>
+                </tr>
+                <tr>
+                    <td class="label">Present Address</td>
+                    <td>:</td>
+                    <td>408/1, Kuratoli, Khilkhet, Dhaka 1229, Bangladesh</td>
+                </tr>
+            </table>
+        </fieldset>
+
+    </div>
+
+</body>
+</html>
