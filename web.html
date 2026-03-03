@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechFlow Solution</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e0e0e0;
+            min-height: 100vh;
+            padding-bottom: 110px;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 18px 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .form-cont {
+            background-color: #ffffff;
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 40px 35px;
+            border: 1px solid #999;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+        .form-cont h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+        .FG {
+            margin-bottom: 20px;
+        }
+        .FG label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+            color: #333;
+        }
+        .FG input,
+        .FG select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 15px;
+            background-color: #ffffff;
+        }
+        .btn {
+            width: 100%;
+            padding: 12px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn:hover {
+            background-color: #006400;
+        }
+        .footer-blue {
+            background-color: #1a5276;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            font-size: 14px;
+        }
+        .footer-black {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            position: absolute;
+            bottom: 38px;
+            left: 0;
+            width: 100%;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        TechFlow Solution
+    </header>
+    <div class="form-cont">
+        <h2>Create Account</h2>
+        <form>
+            <div class="FG">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@gmail.com">
+            </div>
+            <div class="FG">
+                <label for="password">Password</label>
+                <input type="password" id="password">
+            </div>
+            <div class="FG">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password">
+            </div>
+            <div class="FG">
+                <label for="gender">Gender</label>
+                <select id="gender">
+                    <option value="" disabled selected>Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Register</button>
+        </form>
+    </div>
+    <footer class="footer-blue">Current user 1</footer>
+    <footer class="footer-black">&copy; 2026 TechFlow Solution ALL Rights Reserved</footer>
+</body>
+</html>
